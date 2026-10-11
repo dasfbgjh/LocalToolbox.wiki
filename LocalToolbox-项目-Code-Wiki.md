@@ -1,5 +1,3 @@
-# LocalToolbox 项目 Code Wiki
-
 > **版本**: v1.0.3  
 > **语言**: C++17 + JavaScript  
 > **构建工具**: CMake 3.10+  
